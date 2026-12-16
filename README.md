@@ -1,3 +1,5 @@
+> **Como executar este projeto:** veja [COMO_EXECUTAR.md](COMO_EXECUTAR.md).
+
 # Ingestão e Busca Semântica com LangChain e Postgres
 
 ## Objetivo
